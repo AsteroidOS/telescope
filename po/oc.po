@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 12:24+0100\n"
-"PO-Revision-Date: 2026-03-02 12:09+0000\n"
-"Last-Translator: Quentin PAGÈS <quentinantonin@free.fr>\n"
+"PO-Revision-Date: 2026-11-29 07:51+0000\n"
+"Last-Translator: Quentin PAGÈS <quenti@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Occitan <https://hosted.weblate.org/projects/asteroidos/"
 "telescope/oc/>\n"
 "Language: oc\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.16.1-dev\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: app/qml/components/NotificationServiceItem.qml:14
 msgid "None"
@@ -50,7 +50,7 @@ msgstr "Informacions"
 
 #: app/qml/pages/InfoPage.qml:15 app/qml/pages/ScreenshotPage.qml:24
 msgid "Back"
-msgstr ""
+msgstr "Retorn"
 
 #: app/qml/pages/InfoPage.qml:51 app/qml/pages/WatchesPage.qml:11
 msgid "Telescope"
@@ -61,8 +61,6 @@ msgid "Version "
 msgstr "Version "
 
 #: app/qml/pages/InfoPage.qml:65
-#, fuzzy
-#| msgid "This application let you synchronize with AsteroidOS smartwatches"
 msgid "This app lets you sync with AsteroidOS smartwatches"
 msgstr ""
 "Aquesta aplicacion vos permet de vos sincronizar amb las mòstras connectadas "
