@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 12:24+0100\n"
-"PO-Revision-Date: 2023-05-05 05:52+0000\n"
-"Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
+"PO-Revision-Date: 2026-11-30 15:51+0000\n"
+"Last-Translator: Danial Behzadi "
+"<danialbehzadi@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Persian <https://hosted.weblate.org/projects/asteroidos/"
 "telescope/fa/>\n"
 "Language: fa\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.18-dev\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: app/qml/components/NotificationServiceItem.qml:14
 msgid "None"
@@ -50,7 +51,7 @@ msgstr "اطّلاعات"
 
 #: app/qml/pages/InfoPage.qml:15 app/qml/pages/ScreenshotPage.qml:24
 msgid "Back"
-msgstr ""
+msgstr "بازگشت"
 
 #: app/qml/pages/InfoPage.qml:51 app/qml/pages/WatchesPage.qml:11
 msgid "Telescope"
@@ -61,22 +62,16 @@ msgid "Version "
 msgstr "نگارش "
 
 #: app/qml/pages/InfoPage.qml:65
-#, fuzzy
-#| msgid "This application let you synchronize with AsteroidOS smartwatches"
 msgid "This app lets you sync with AsteroidOS smartwatches"
-msgstr "این برنامه می‌گذارد با ساعت‌های هوشمند استرویداواس همگام شوید"
+msgstr "این کاره می‌گذارد با ساعت‌های هوشمند استرویداواس همگام شوید"
 
 #: app/qml/pages/InfoPage.qml:74
-#, fuzzy
-#| msgid ""
-#| "Released under the terms of the <a href=\"https://github.com/AsteroidOS/"
-#| "telescope/blob/master/LICENSE\">GNU GPL v3</a>"
 msgid ""
 "Copylefted libre software, licensed <a href=\"https://github.com/AsteroidOS/"
 "telescope/blob/master/LICENSE\">GPLv3+</a>"
 msgstr ""
-"منتشر شده با شرایط <a href=\"https://github.com/AsteroidOS/telescope/blob/"
-"master/LICENSE\">نگارش ۳ GPL گنو</a>"
+"نرم‌افزار آزاد کپی‌لفت منتشر شده با شرایط <a href=\"https://github.com/"
+"AsteroidOS/telescope/blob/master/LICENSE\">GPLv3+</a>"
 
 #: app/qml/pages/LocationPicker.qml:10
 msgid "LocationPicker"
@@ -104,7 +99,7 @@ msgstr "ناشناخته"
 
 #: app/qml/pages/MainMenuPage.qml:103
 msgid "Sync device clock"
-msgstr ""
+msgstr "همگام سازی ساعت افزاره"
 
 #: app/qml/pages/MainMenuPage.qml:136
 msgid "Watch-Finder"
@@ -140,7 +135,7 @@ msgstr "پرونده ذخیره شد در "
 
 #: app/qml/pages/WatchesPage.qml:87
 msgid "Connect a smartwatch using the system settings first."
-msgstr ""
+msgstr "نخست وصل کردن ساعت هوشمند با استفاده از تنظیمات سامانه."
 
 #: app/qml/pages/WeatherSettingsDialog.qml:10
 msgid "Weather Settings"
