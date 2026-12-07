@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 12:24+0100\n"
-"PO-Revision-Date: 2025-06-02 12:01+0000\n"
-"Last-Translator: Adolfo Jayme Barrientos <fitojb@ubuntu.com>\n"
+"PO-Revision-Date: 2026-12-08 18:51+0000\n"
+"Last-Translator: fserrador <fserrador@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/asteroidos/"
 "telescope/es/>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12-dev\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #: app/qml/components/NotificationServiceItem.qml:14
 msgid "None"
@@ -37,11 +37,11 @@ msgstr "Vibrar en notificación"
 
 #: app/qml/pages/ExportPage.qml:18
 msgid "Share with"
-msgstr ""
+msgstr "Compartir con"
 
 #: app/qml/pages/ExportPage.qml:18
 msgid "Save with"
-msgstr ""
+msgstr "Guardar con"
 
 #: app/qml/pages/InfoPage.qml:10 app/qml/pages/MainMenuPage.qml:20
 #: app/qml/pages/WatchesPage.qml:17
@@ -50,7 +50,7 @@ msgstr "Acerca de"
 
 #: app/qml/pages/InfoPage.qml:15 app/qml/pages/ScreenshotPage.qml:24
 msgid "Back"
-msgstr ""
+msgstr "Atrás"
 
 #: app/qml/pages/InfoPage.qml:51 app/qml/pages/WatchesPage.qml:11
 msgid "Telescope"
@@ -61,23 +61,16 @@ msgid "Version "
 msgstr "Versión "
 
 #: app/qml/pages/InfoPage.qml:65
-#, fuzzy
-#| msgid "This application let you synchronize with AsteroidOS smartwatches"
 msgid "This app lets you sync with AsteroidOS smartwatches"
-msgstr ""
-"Esta aplicación permite sincronizar con relojes inteligentes AsteroidOS"
+msgstr "Esta apl le permite sincronizar con relojes inteligentes AsteroidOS"
 
 #: app/qml/pages/InfoPage.qml:74
-#, fuzzy
-#| msgid ""
-#| "Released under the terms of the <a href=\"https://github.com/AsteroidOS/"
-#| "telescope/blob/master/LICENSE\">GNU GPL v3</a>"
 msgid ""
 "Copylefted libre software, licensed <a href=\"https://github.com/AsteroidOS/"
 "telescope/blob/master/LICENSE\">GPLv3+</a>"
 msgstr ""
-"Disponible en virtud de los términos de la <a href=\"https://github.com/"
-"AsteroidOS/telescope/blob/master/LICENSE\">GNU GPL v3</a>"
+"Software libre copyleft, licenciado en <a href=\"https://github.com/"
+"AsteroidOS/telescope/blob/master/LICENSE\">GPLv3+</a>"
 
 #: app/qml/pages/LocationPicker.qml:10
 msgid "LocationPicker"
@@ -105,7 +98,7 @@ msgstr "desconocido"
 
 #: app/qml/pages/MainMenuPage.qml:103
 msgid "Sync device clock"
-msgstr ""
+msgstr "Sinc. reloj de dispositivo"
 
 #: app/qml/pages/MainMenuPage.qml:136
 msgid "Watch-Finder"
@@ -121,27 +114,28 @@ msgstr "Buscar el reloj"
 
 #: app/qml/pages/MainMenuPage.qml:158
 msgid "Take a screenshot"
-msgstr ""
+msgstr "Tomar un pantallazo"
 
 #: app/qml/pages/ScreenshotPage.qml:19
 msgid "Screenshot"
-msgstr ""
+msgstr "Captura"
 
 #: app/qml/pages/ScreenshotPage.qml:34
 msgid "Save"
-msgstr ""
+msgstr "Guardar"
 
 #: app/qml/pages/ScreenshotPage.qml:46
 msgid "Share"
-msgstr ""
+msgstr "Compartir"
 
 #: app/qml/pages/ScreenshotPage.qml:94
 msgid "File saved under "
-msgstr ""
+msgstr "Archivo guardado bajo "
 
 #: app/qml/pages/WatchesPage.qml:87
 msgid "Connect a smartwatch using the system settings first."
 msgstr ""
+"Conectar un reloj inteligente utilizando primero los ajustes del sistema."
 
 #: app/qml/pages/WeatherSettingsDialog.qml:10
 msgid "Weather Settings"
