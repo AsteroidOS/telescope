@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 12:24+0100\n"
-"PO-Revision-Date: 2026-01-28 10:50+0000\n"
-"Last-Translator: Çağhan Demir <dmrcghn@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 18:51+0000\n"
+"Last-Translator: Emin Tufan Çetin <etc@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/asteroidos/"
 "telescope/tr/>\n"
 "Language: tr\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16-dev\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #: app/qml/components/NotificationServiceItem.qml:14
 msgid "None"
@@ -25,7 +25,7 @@ msgstr "Hiçbiri"
 
 #: app/qml/components/NotificationServiceItem.qml:15
 msgid "Normal"
-msgstr "Normal"
+msgstr "Olağan"
 
 #: app/qml/components/NotificationServiceItem.qml:16
 msgid "Strong"
@@ -50,7 +50,7 @@ msgstr "Bilgi"
 
 #: app/qml/pages/InfoPage.qml:15 app/qml/pages/ScreenshotPage.qml:24
 msgid "Back"
-msgstr ""
+msgstr "Geri"
 
 #: app/qml/pages/InfoPage.qml:51 app/qml/pages/WatchesPage.qml:11
 msgid "Telescope"
@@ -61,23 +61,16 @@ msgid "Version "
 msgstr "Sürüm "
 
 #: app/qml/pages/InfoPage.qml:65
-#, fuzzy
-#| msgid "This application let you synchronize with AsteroidOS smartwatches"
 msgid "This app lets you sync with AsteroidOS smartwatches"
-msgstr ""
-"Bu uygulama AsteroidOS akıllı saatler ile senkronizasyon yapmanızı sağlar"
+msgstr "Bu uygulama AsteroidOS akıllı saatlerle eşzamanlamanızı sağlar"
 
 #: app/qml/pages/InfoPage.qml:74
-#, fuzzy
-#| msgid ""
-#| "Released under the terms of the <a href=\"https://github.com/AsteroidOS/"
-#| "telescope/blob/master/LICENSE\">GNU GPL v3</a>"
 msgid ""
 "Copylefted libre software, licensed <a href=\"https://github.com/AsteroidOS/"
 "telescope/blob/master/LICENSE\">GPLv3+</a>"
 msgstr ""
-"<a href=\"https://github.com/AsteroidOS/telescope/blob/master/LICENSE\">GNU "
-"GPL v3</a> koşulları altında dağıtılmıştır"
+"Telifsiz özgür yazılım, <a href=\"https://github.com/AsteroidOS/telescope/"
+"blob/master/LICENSE\">GPLv3+</a> lisanslı"
 
 #: app/qml/pages/LocationPicker.qml:10
 msgid "LocationPicker"
@@ -105,7 +98,7 @@ msgstr "bilinmeyen"
 
 #: app/qml/pages/MainMenuPage.qml:103
 msgid "Sync device clock"
-msgstr ""
+msgstr "Aygıt saatini eşzamanla"
 
 #: app/qml/pages/MainMenuPage.qml:136
 msgid "Watch-Finder"
@@ -141,7 +134,7 @@ msgstr "Dosya kaydedildi: "
 
 #: app/qml/pages/WatchesPage.qml:87
 msgid "Connect a smartwatch using the system settings first."
-msgstr ""
+msgstr "Önce sistem ayarlarını kullanarak akıllı saat bağlayın."
 
 #: app/qml/pages/WeatherSettingsDialog.qml:10
 msgid "Weather Settings"
