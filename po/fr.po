@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 12:24+0100\n"
-"PO-Revision-Date: 2026-12-08 18:51+0000\n"
+"PO-Revision-Date: 2026-12-11 08:51+0000\n"
 "Last-Translator: \"David D.\" <dadu042@users.noreply.hosted.weblate.org>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/asteroidos/"
 "telescope/fr/>\n"
@@ -61,12 +61,10 @@ msgid "Version "
 msgstr "Version "
 
 #: app/qml/pages/InfoPage.qml:65
-#, fuzzy
-#| msgid "This application let you synchronize with AsteroidOS smartwatches"
 msgid "This app lets you sync with AsteroidOS smartwatches"
 msgstr ""
-"Cette application vous permet de vous synchroniser avec les montres "
-"connectées sous AsteroidOS"
+"Cette app vous permet de synchroniser avec les montres connectées sous "
+"AsteroidOS"
 
 #: app/qml/pages/InfoPage.qml:74
 #, fuzzy
