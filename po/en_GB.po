@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 12:24+0100\n"
-"PO-Revision-Date: 2024-11-27 12:36+0000\n"
-"Last-Translator: Andi Chandler <andi@gowling.com>\n"
+"PO-Revision-Date: 2026-12-28 14:51+0000\n"
+"Last-Translator: Andi Chandler <andibing@users.noreply.hosted.weblate.org>\n"
 "Language-Team: English (United Kingdom) <https://hosted.weblate.org/projects/"
 "asteroidos/telescope/en_GB/>\n"
 "Language: en_GB\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.9-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: app/qml/components/NotificationServiceItem.qml:14
 msgid "None"
@@ -50,7 +50,7 @@ msgstr "Info"
 
 #: app/qml/pages/InfoPage.qml:15 app/qml/pages/ScreenshotPage.qml:24
 msgid "Back"
-msgstr ""
+msgstr "Back"
 
 #: app/qml/pages/InfoPage.qml:51 app/qml/pages/WatchesPage.qml:11
 msgid "Telescope"
@@ -61,22 +61,16 @@ msgid "Version "
 msgstr "Version "
 
 #: app/qml/pages/InfoPage.qml:65
-#, fuzzy
-#| msgid "This application let you synchronize with AsteroidOS smartwatches"
 msgid "This app lets you sync with AsteroidOS smartwatches"
-msgstr "This application let you synchronise with AsteroidOS smartwatches"
+msgstr "This app lets you sync with AsteroidOS smartwatches"
 
 #: app/qml/pages/InfoPage.qml:74
-#, fuzzy
-#| msgid ""
-#| "Released under the terms of the <a href=\"https://github.com/AsteroidOS/"
-#| "telescope/blob/master/LICENSE\">GNU GPL v3</a>"
 msgid ""
 "Copylefted libre software, licensed <a href=\"https://github.com/AsteroidOS/"
 "telescope/blob/master/LICENSE\">GPLv3+</a>"
 msgstr ""
-"Released under the terms of the <a href=\"https://github.com/AsteroidOS/"
-"telescope/blob/master/LICENSE\">GNU GPL v3</a>"
+"Copylefted libre software, licensed <a href=\"https://github.com/AsteroidOS/"
+"telescope/blob/master/LICENSE\">GPLv3+</a>"
 
 #: app/qml/pages/LocationPicker.qml:10
 msgid "LocationPicker"
@@ -104,7 +98,7 @@ msgstr "unknown"
 
 #: app/qml/pages/MainMenuPage.qml:103
 msgid "Sync device clock"
-msgstr ""
+msgstr "Sync device clock"
 
 #: app/qml/pages/MainMenuPage.qml:136
 msgid "Watch-Finder"
@@ -140,7 +134,7 @@ msgstr "File saved under "
 
 #: app/qml/pages/WatchesPage.qml:87
 msgid "Connect a smartwatch using the system settings first."
-msgstr ""
+msgstr "Connect a smartwatch using the system settings first."
 
 #: app/qml/pages/WeatherSettingsDialog.qml:10
 msgid "Weather Settings"
