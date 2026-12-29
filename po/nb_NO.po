@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 12:24+0100\n"
-"PO-Revision-Date: 2026-12-28 14:51+0000\n"
+"PO-Revision-Date: 2026-12-30 22:52+0000\n"
 "Last-Translator: Rudi Endresen <rudi@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/"
 "asteroidos/telescope/nb/>\n"
@@ -65,16 +65,12 @@ msgid "This app lets you sync with AsteroidOS smartwatches"
 msgstr "Dette programmet lar deg synkronisere med AsteroidOS-smartklokker"
 
 #: app/qml/pages/InfoPage.qml:74
-#, fuzzy
-#| msgid ""
-#| "Released under the terms of the <a href=\"https://github.com/AsteroidOS/"
-#| "telescope/blob/master/LICENSE\">GNU GPL v3</a>"
 msgid ""
 "Copylefted libre software, licensed <a href=\"https://github.com/AsteroidOS/"
 "telescope/blob/master/LICENSE\">GPLv3+</a>"
 msgstr ""
-"Utgitt med <a href=\"https://github.com/AsteroidOS/telescope/blob/master/"
-"LICENSE\">GPLv3+-listens</a>"
+"Copyleft-lisensiert fri programvare, lisensiert under <a href=\"https://"
+"github.com/AsteroidOS/telescope/blob/master/LICENSE\">GPLv3+</a>"
 
 #: app/qml/pages/LocationPicker.qml:10
 msgid "LocationPicker"
@@ -102,7 +98,7 @@ msgstr "Ukjent"
 
 #: app/qml/pages/MainMenuPage.qml:103
 msgid "Sync device clock"
-msgstr ""
+msgstr "Synkroniser enhetens klokke"
 
 #: app/qml/pages/MainMenuPage.qml:136
 msgid "Watch-Finder"
@@ -138,7 +134,7 @@ msgstr "Fil lagret i "
 
 #: app/qml/pages/WatchesPage.qml:87
 msgid "Connect a smartwatch using the system settings first."
-msgstr ""
+msgstr "Først må du koble til en smartklokke i systeminnstillingene."
 
 #: app/qml/pages/WeatherSettingsDialog.qml:10
 msgid "Weather Settings"
