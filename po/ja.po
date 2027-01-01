@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 12:24+0100\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
+"PO-Revision-Date: 2027-01-02 04:52+0000\n"
+"Last-Translator: Hosted Weblate user 151872 "
+"<largestone@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/asteroidos/"
 "telescope/ja/>\n"
 "Language: ja\n"
@@ -17,122 +18,125 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: app/qml/components/NotificationServiceItem.qml:14
 msgid "None"
-msgstr ""
+msgstr "なし"
 
 #: app/qml/components/NotificationServiceItem.qml:15
 msgid "Normal"
-msgstr ""
+msgstr "標準"
 
 #: app/qml/components/NotificationServiceItem.qml:16
 msgid "Strong"
-msgstr ""
+msgstr "強"
 
 #: app/qml/components/NotificationServiceItem.qml:26
 msgid "Vibration on notification"
-msgstr ""
+msgstr "通知時の振動"
 
 #: app/qml/pages/ExportPage.qml:18
 msgid "Share with"
-msgstr ""
+msgstr "共有先"
 
 #: app/qml/pages/ExportPage.qml:18
 msgid "Save with"
-msgstr ""
+msgstr "保存先"
 
 #: app/qml/pages/InfoPage.qml:10 app/qml/pages/MainMenuPage.qml:20
 #: app/qml/pages/WatchesPage.qml:17
 msgid "Info"
-msgstr ""
+msgstr "情報"
 
 #: app/qml/pages/InfoPage.qml:15 app/qml/pages/ScreenshotPage.qml:24
 msgid "Back"
-msgstr ""
+msgstr "戻る"
 
 #: app/qml/pages/InfoPage.qml:51 app/qml/pages/WatchesPage.qml:11
 msgid "Telescope"
-msgstr ""
+msgstr "Telescope"
 
 #: app/qml/pages/InfoPage.qml:58
 msgid "Version "
-msgstr ""
+msgstr "バージョン "
 
 #: app/qml/pages/InfoPage.qml:65
 msgid "This app lets you sync with AsteroidOS smartwatches"
-msgstr ""
+msgstr "このアプリはAsteroidOS スマートウォッチと同期します"
 
 #: app/qml/pages/InfoPage.qml:74
 msgid ""
 "Copylefted libre software, licensed <a href=\"https://github.com/AsteroidOS/"
 "telescope/blob/master/LICENSE\">GPLv3+</a>"
 msgstr ""
+"コピーレフト済み自由ソフトウェア、<a href=\"https://github.com/AsteroidOS/"
+"telescope/blob/master/LICENSE\">GPLv3+</a> ライセンス"
 
 #: app/qml/pages/LocationPicker.qml:10
 msgid "LocationPicker"
-msgstr ""
+msgstr "LocationPicker"
 
 #: app/qml/pages/MainMenuPage.qml:14
 msgid "Menu"
-msgstr ""
+msgstr "メニュー"
 
 #: app/qml/pages/MainMenuPage.qml:27
 msgid "Restart Service"
-msgstr ""
+msgstr "サービスを再起動"
 
 #: app/qml/pages/MainMenuPage.qml:60
 msgid "connected"
-msgstr ""
+msgstr "接続済"
 
 #: app/qml/pages/MainMenuPage.qml:60
 msgid "disconnected"
-msgstr ""
+msgstr "未接続"
 
 #: app/qml/pages/MainMenuPage.qml:77
 msgid "unkown"
-msgstr ""
+msgstr "不明"
 
 #: app/qml/pages/MainMenuPage.qml:103
 msgid "Sync device clock"
-msgstr ""
+msgstr "デバイスの時計と同期"
 
 #: app/qml/pages/MainMenuPage.qml:136
 msgid "Watch-Finder"
-msgstr ""
+msgstr "Watch-Finder"
 
 #: app/qml/pages/MainMenuPage.qml:136
 msgid "The phone is looking for you!"
-msgstr ""
+msgstr "スマートウォッチを探しています！"
 
 #: app/qml/pages/MainMenuPage.qml:139
 msgid "Find my watch"
-msgstr ""
+msgstr "時計を探す"
 
 #: app/qml/pages/MainMenuPage.qml:158
 msgid "Take a screenshot"
-msgstr ""
+msgstr "スクリーンショットを撮る"
 
 #: app/qml/pages/ScreenshotPage.qml:19
 msgid "Screenshot"
-msgstr ""
+msgstr "スクリーンショット"
 
 #: app/qml/pages/ScreenshotPage.qml:34
 msgid "Save"
-msgstr ""
+msgstr "保存"
 
 #: app/qml/pages/ScreenshotPage.qml:46
 msgid "Share"
-msgstr ""
+msgstr "共有"
 
 #: app/qml/pages/ScreenshotPage.qml:94
 msgid "File saved under "
-msgstr ""
+msgstr "ファイルの保存先 "
 
 #: app/qml/pages/WatchesPage.qml:87
 msgid "Connect a smartwatch using the system settings first."
-msgstr ""
+msgstr "最初にシステム設定を使用してスマートウォッチを接続してください。"
 
 #: app/qml/pages/WeatherSettingsDialog.qml:10
 msgid "Weather Settings"
-msgstr ""
+msgstr "天気の設定"
